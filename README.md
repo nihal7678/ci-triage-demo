@@ -38,8 +38,8 @@ Python, scikit-learn, FastAPI, GitHub Actions
 ## Getting started
 
 ```bash
-git clone https://github.com/nihal7678/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/nihal7678/<ci-triage-demo>.git
+cd <ci-triage-demo>
 pip install -r requirements.txt
 ```
 
